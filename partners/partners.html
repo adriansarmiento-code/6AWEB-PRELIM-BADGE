@@ -1,0 +1,40 @@
+<section class="hero-section">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1 class="hero-title">Our Partners</h1>
+      <p class="hero-description">
+        You can achieve a very impressive effect by using our animated navbar, which is transparent on start, and change the color after the scroll.
+      </p>
+      <button class="sponsor-button">Become a Sponsor</button>
+    </div>
+  </div>
+</section>
+
+<section class="partners-section">
+  <h2 class="section-title">Below are our Corporate Partners</h2>
+
+  <div class="partners-table-container">
+    <table class="partners-table">
+      <thead>
+        <tr>
+          <th>Company</th>
+          <th>Trademark</th>
+          <th>Sponsorship</th>
+          <th>Go to Website</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let partner of partners">
+          <td>{{ partner.company }}</td>
+          <td>
+            <img [src]="partner.logo" [alt]="partner.company + ' logo'" class="partner-logo">
+          </td>
+          <td>{{ partner.sponsorship }}</td>
+          <td>
+            <a [href]="partner.website" target="_blank" class="website-link">View website</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>

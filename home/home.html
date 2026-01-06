@@ -1,0 +1,28 @@
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1 class="hero-title">Research Conferences</h1>
+      <h2 class="hero-subtitle">Join our online events this 2026!</h2>
+      <p class="hero-registration">Early-Bird Registration</p>
+    </div>
+  </div>
+</section>
+
+<!-- Conferences Section -->
+<section class="conferences-section">
+  <h2 class="section-title">Join our Research Conferences around the Globe!</h2>
+
+  <div class="conferences-grid">
+    <div class="conference-card" *ngFor="let conference of conferences">
+      <div class="conference-image">
+        <img [src]="conference.image" [alt]="conference.location">
+      </div>
+      <div class="conference-content">
+        <h3 class="conference-location">{{ conference.location }}</h3>
+        <p class="conference-description">{{ conference.description }}</p>
+        <p class="conference-field">{{ conference.field }}</p>
+      </div>
+    </div>
+  </div>
+</section>

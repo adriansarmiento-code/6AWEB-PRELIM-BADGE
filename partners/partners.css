@@ -1,0 +1,174 @@
+
+.hero-section {
+  height: 400px;
+  background-image: url('https://images.unsplash.com/photo-1623973465995-1712709f8293?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1fHx8ZW58MHx8fHx8');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  color: white;
+  padding: 20px;
+  max-width: 900px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin: 0 0 20px 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-description {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  margin: 0 0 30px 0;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.sponsor-button {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: white;
+  background-color: transparent;
+  border: 2px solid white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sponsor-button:hover {
+  background-color: white;
+  color: #333;
+}
+
+.partners-section {
+  padding: 60px 40px;
+  background-color: #f8f9fa;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.partners-table-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.partners-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.partners-table thead {
+  background-color: #f8f9fa;
+}
+
+.partners-table th {
+  padding: 20px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #dee2e6;
+  font-size: 1rem;
+}
+
+.partners-table td {
+  padding: 25px 20px;
+  border-bottom: 1px solid #dee2e6;
+  color: #555;
+  font-size: 1rem;
+}
+
+.partners-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.partner-logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+.website-link {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.website-link:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .partners-section {
+    padding: 40px 20px;
+  }
+
+  .partners-table-container {
+    overflow-x: auto;
+  }
+
+  .partners-table {
+    min-width: 600px;
+  }
+
+  .partners-table th,
+  .partners-table td {
+    padding: 15px 10px;
+    font-size: 0.9rem;
+  }
+
+  .partner-logo {
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-description {
+    font-size: 0.9rem;
+  }
+
+  .sponsor-button {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+}
